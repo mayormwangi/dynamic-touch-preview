@@ -154,6 +154,8 @@ textarea{min-height:130px;resize:vertical}
 .foot-grid ul{list-style:none;display:grid;gap:10px}
 .foot-grid a{text-decoration:none;color:rgba(255,255,255,.75)}
 .foot-grid a:hover{color:#fff}
+.side-list a{color:var(--plum);text-decoration:none;font-weight:500}.side-list a:hover{text-decoration:underline}
+.foot-grid ul li a[href^="mailto"]{word-break:break-all}
 .foot-grid p{color:rgba(255,255,255,.7);max-width:34ch}
 .foot-bottom{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.88rem}
 .foot-bottom a{color:rgba(255,255,255,.75);text-decoration:none;margin-left:18px}
