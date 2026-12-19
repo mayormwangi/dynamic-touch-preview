@@ -193,3 +193,32 @@ textarea{min-height:130px;resize:vertical}
 
 .map iframe{width:100%;height:260px;margin:6px 0 4px;border:0;border-radius:22px;box-shadow:var(--shadow);display:block}
 .bg-paper .card,.bg-paper details{background:#fff}
+
+/* upbeat refresh */
+.hero{overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:60vw;height:60vw;max-width:780px;max-height:780px;background:radial-gradient(closest-side,rgba(154,136,207,.28),transparent 70%);z-index:-1}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:10px;background:var(--sage-xl);color:var(--plum);padding:8px 16px;border-radius:16px;letter-spacing:.1em;font-size:.74rem;line-height:1.4}
+.hero .eyebrow::before{flex:none}
+.hero .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(200,168,107,.25)}
+.hero h1 em{background:linear-gradient(transparent 72%,rgba(200,168,107,.35) 72%);padding:0 .08em}
+.btn-primary{background:linear-gradient(135deg,#5A47A0,var(--plum));}
+.btn-primary:hover{background:linear-gradient(135deg,#4B3B7C,var(--plum-deep))}
+.card{position:relative}
+.card img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.04)}
+.card>img{display:block}
+.card{isolation:isolate}
+.card > img{overflow:hidden}
+.feature{transition:transform .3s ease,box-shadow .3s ease}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature:nth-child(4n+1) .ic{background:#EFEBF8}
+.feature:nth-child(4n+2) .ic{background:#F7EFDF;color:#8A6A2E}
+.feature:nth-child(4n+3) .ic{background:#E8F1EC;color:#3F6B55}
+.feature:nth-child(4n+4) .ic{background:#FBEAF0;color:#8C3B5E}
+.moments{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:8px}
+.moments span{padding:12px 20px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:500;color:var(--plum);box-shadow:0 6px 18px -12px rgba(47,37,82,.35);transition:transform .25s}
+.moments span:hover{transform:translateY(-3px) rotate(-1deg)}
+.moments span:nth-child(3n+2){background:#F7EFDF;border-color:#EBDDBF;color:#6E5323}
+.moments span:nth-child(3n){background:var(--sage-xl);border-color:#DDD5F0}
+.step{transition:transform .3s,background .3s}.step:hover{transform:translateY(-4px);background:rgba(255,255,255,.12)}
+.hero-media img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
